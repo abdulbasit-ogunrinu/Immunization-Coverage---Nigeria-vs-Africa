@@ -9,6 +9,15 @@ This README is the project's full report. It states the main question, aim and o
 
 > **Open the dashboard:** [Immunization Coverage — Nigeria vs Africa on GitHub Pages](https://abdulbasit-ogunrinu.github.io/Immunization-Coverage---Nigeria-vs-Africa/reports/immunization_report.html). The HTML file keeps its original name and is served directly from the repository.
 
+## About this project
+
+This repository is a reproducible public-health data analysis of routine immunization coverage in Nigeria, benchmarked against the rest of Africa. It brings together WHO/UNICEF WUENIC estimates (2000–2025), the Nigerian DHS survey programme (including NDHS 2023–24 state, wealth, residence and education breakdowns), and Nigerian state boundaries.
+
+- **Question:** who is being reached, who is left behind, and where has progress stagnated?
+- **Scope:** 47 African countries, 9 comparison peers, 37 Nigerian states plus the FCT, 5 survey rounds, 11 charts and 10 tables.
+- **Outputs:** the full standalone report in this README, a self-contained HTML dashboard, and every table and figure used to build them.
+- **Reproducibility:** cached raw inputs with a SHA-256 manifest, explicit quality-assurance checks, and a one-command pipeline (`python -m src.run_all`).
+
 ---
 
 ## Contents
