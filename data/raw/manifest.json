@@ -1,0 +1,113 @@
+[
+  {
+    "source": "The DHS Program",
+    "dataset": "NDHS 2023-24 CH_VACC_C_BAS (all breakdowns)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?f=json&surveyIds=NG2024DHS&indicatorIds=CH_VACC_C_BAS&breakdown=all",
+    "path": "data/raw/dhs/NG2024DHS_CH_VACC_C_BAS_all.json",
+    "fetched_at": "2026-11-29T07:07:58+00:00",
+    "n_rows": 66,
+    "sha256": "4388e6c602f9f18e23aaf9e7b4a77b48be8a8429af3172c45ad38725f4053663",
+    "bytes": 53341
+  },
+  {
+    "source": "The DHS Program",
+    "dataset": "NDHS 2023-24 CH_VACC_C_DP1 (all breakdowns)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?f=json&surveyIds=NG2024DHS&indicatorIds=CH_VACC_C_DP1&breakdown=all",
+    "path": "data/raw/dhs/NG2024DHS_CH_VACC_C_DP1_all.json",
+    "fetched_at": "2026-11-29T07:07:56+00:00",
+    "n_rows": 66,
+    "sha256": "e60066ecd2aac874f97e9170f93af2010738d90102db9bdef0ff23c0d94f3bab",
+    "bytes": 52740
+  },
+  {
+    "source": "The DHS Program",
+    "dataset": "NDHS 2023-24 CH_VACC_C_DP3 (all breakdowns)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?f=json&surveyIds=NG2024DHS&indicatorIds=CH_VACC_C_DP3&breakdown=all",
+    "path": "data/raw/dhs/NG2024DHS_CH_VACC_C_DP3_all.json",
+    "fetched_at": "2026-11-29T07:07:57+00:00",
+    "n_rows": 66,
+    "sha256": "035bb9b238875490447b7c36e66a39c74a865d2998569aba35bdf1b73d4ac942",
+    "bytes": 52748
+  },
+  {
+    "source": "The DHS Program",
+    "dataset": "NDHS 2023-24 CH_VACC_C_MSL (all breakdowns)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?f=json&surveyIds=NG2024DHS&indicatorIds=CH_VACC_C_MSL&breakdown=all",
+    "path": "data/raw/dhs/NG2024DHS_CH_VACC_C_MSL_all.json",
+    "fetched_at": "2026-11-29T07:07:58+00:00",
+    "n_rows": 66,
+    "sha256": "b5dc3a04978fba5a6d83ba217f26a1e4d13909ed7b42044e8f4fa05dcfbb1a3f",
+    "bytes": 52870
+  },
+  {
+    "source": "The DHS Program",
+    "dataset": "NDHS 2023-24 CH_VACC_C_NON (all breakdowns)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?f=json&surveyIds=NG2024DHS&indicatorIds=CH_VACC_C_NON&breakdown=all",
+    "path": "data/raw/dhs/NG2024DHS_CH_VACC_C_NON_all.json",
+    "fetched_at": "2026-11-29T07:07:59+00:00",
+    "n_rows": 66,
+    "sha256": "3d626af6edbd6a2da7037cdba44eb4f30880c27e8a9672ccf086fa96fe546548",
+    "bytes": 52590
+  },
+  {
+    "source": "The DHS Program",
+    "dataset": "Nigeria national vaccination trend",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?f=json&surveyIds=NG2003DHS%2CNG2008DHS%2CNG2010MIS%2CNG2013DHS%2CNG2015MIS%2CNG2018DHS%2CNG2021MIS%2CNG2024DHS&indicatorIds=CH_VACC_C_DP3%2CCH_VACC_C_MSL%2CCH_VACC_C_BAS%2CCH_VACC_C_NON&breakdown=national",
+    "path": "data/raw/dhs/ng_national_trend.json",
+    "fetched_at": "2026-11-29T07:07:59+00:00",
+    "n_rows": 20,
+    "sha256": "dc63c3e82cc7a430709651191435e55027ad1d1aeac44f80d63565d9ce1929db",
+    "bytes": 15650
+  },
+  {
+    "source": "The DHS Program",
+    "dataset": "Nigeria survey list",
+    "url": "https://api.dhsprogram.com/rest/dhs/surveys?f=json&countryIds=NG&returnFields=SurveyId%2CSurveyYear%2CSurveyYearLabel%2CSurveyType%2CFieldworkStart%2CFieldworkEnd%2CNumberOfWomen%2CNumberOfMen",
+    "path": "data/raw/dhs/ng_surveys.json",
+    "fetched_at": "2026-11-29T07:07:56+00:00",
+    "n_rows": 10,
+    "sha256": "678304701d2e85e1b6c2bb2830963ff34b8d0f00c2ed86cbf142796ea34438ce",
+    "bytes": 2532
+  },
+  {
+    "source": "geoBoundaries (gbOpen)",
+    "dataset": "Nigeria ADM1 boundaries",
+    "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/NGA/ADM1/geoBoundaries-NGA-ADM1_simplified.geojson",
+    "path": "data/raw/geoBoundaries-NGA-ADM1_simplified.geojson",
+    "fetched_at": "2026-11-29T07:38:49+00:00",
+    "n_rows": 37,
+    "sha256": "bd3169f56a106a17808f9919ef2f9de2b0519dabb6c6be077b3eb51e3255b4c5",
+    "bytes": 787091,
+    "license": "gbOpen (CC BY 4.0)"
+  },
+  {
+    "source": "WHO Global Health Observatory",
+    "dataset": "WUENIC VACCINECOVERAGE_DTP1",
+    "url": "https://ghoapi.azureedge.net/api/VACCINECOVERAGE_DTP1?$filter=ParentLocationCode%20eq%20%27AFR%27%20and%20TimeDim%20ge%202000%20and%20TimeDim%20le%202025",
+    "path": "data/raw/who/VACCINECOVERAGE_DTP1.json",
+    "fetched_at": "2026-11-29T07:07:51+00:00",
+    "n_rows": 1211,
+    "sha256": "d915e432eba1f21d819f78eebf0494dedb84fd7118e9637435abd5b8d2899fcd",
+    "bytes": 861128
+  },
+  {
+    "source": "WHO Global Health Observatory",
+    "dataset": "WUENIC WHS4_100",
+    "url": "https://ghoapi.azureedge.net/api/WHS4_100?$filter=ParentLocationCode%20eq%20%27AFR%27%20and%20TimeDim%20ge%202000%20and%20TimeDim%20le%202025",
+    "path": "data/raw/who/WHS4_100.json",
+    "fetched_at": "2026-11-29T07:07:53+00:00",
+    "n_rows": 1211,
+    "sha256": "9f0d28d979b0e7ee7e7a64fb4dabb7e3a4e2574033960ba35636102c200efa98",
+    "bytes": 846629
+  },
+  {
+    "source": "WHO Global Health Observatory",
+    "dataset": "WUENIC WHS8_110",
+    "url": "https://ghoapi.azureedge.net/api/WHS8_110?$filter=ParentLocationCode%20eq%20%27AFR%27%20and%20TimeDim%20ge%202000%20and%20TimeDim%20le%202025",
+    "path": "data/raw/who/WHS8_110.json",
+    "fetched_at": "2026-11-29T07:07:54+00:00",
+    "n_rows": 1211,
+    "sha256": "8f383c72d0e21644bd1918c89ab3e4697a5fe80683614fda5220fd37475c9188",
+    "bytes": 846628
+  }
+]

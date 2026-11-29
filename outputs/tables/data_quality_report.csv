@@ -1,0 +1,21 @@
+check,dataset,result,status,detail
+Countries in panel,WUENIC,47,PASS,expected 47; WHO African Region
+Years in panel,WUENIC,26,PASS,2000-2025; expected 26
+Duplicate country-year-indicator rows,WUENIC,0,PASS,
+Missing source coverage values,WUENIC,0,PASS,of 3633 raw rows; counted before dropping
+Non-numeric coverage values,WUENIC,0,PASS,coerced to NaN then dropped
+Values outside 0-100,WUENIC,0,PASS,
+Years with peer data,WUENIC,26,PASS,expected 26
+Country-year-indicator cells,WUENIC,3633,INFO,33 source cells absent (e.g. South Sudan 2000–2010)
+DHS rounds in trend,DHS,5,PASS,"expected 5; 2003, 2008, 2013, 2018, 2023–24"
+DHS national DTP3 latest,DHS,53.4,PASS,2023–24
+Unmapped DHS indicator codes,DHS,0,PASS,of 20 rows
+States in NDHS 2023-24 table,DHS,37,PASS,expected 37 (36 states + FCT)
+States with DTP3 estimate,DHS,37,PASS,
+States with <100 children (DTP3 denominator),DHS,12,WARN,wide confidence intervals expected
+Minimum state denominator (DTP3),DHS,49,INFO,interpret small-state ranks with caution
+State coverage range (DTP3),DHS,10.9-94.6,INFO,
+Wealth groups,DHS,5,PASS,"expected 5; Lowest, Second, Middle, Fourth, Highest"
+Residence groups,DHS,2,PASS,"expected 2; Urban, Rural"
+Education groups,DHS,4,PASS,"expected 4; No education, Primary, Secondary, Higher"
+"Wealth gradient (DTP3, Q5-Q1)",DHS,49.6,INFO,percentage points

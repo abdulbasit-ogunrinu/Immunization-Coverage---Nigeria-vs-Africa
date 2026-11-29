@@ -1,0 +1,7 @@
+# Keep data and generated artifacts byte-for-byte so the raw-file SHA-256
+# manifest, embedded HTML images and exported tables verify on every platform.
+data/raw/** -text
+data/processed/** -text
+outputs/** -text
+reports/** -text
+assets/fonts/*.ttf binary

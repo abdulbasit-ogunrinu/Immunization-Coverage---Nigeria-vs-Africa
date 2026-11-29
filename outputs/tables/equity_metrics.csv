@@ -1,0 +1,66 @@
+dimension,indicator,metric,value,unit
+Wealth quintile,dtp1,Q1 (poorest),43.2,%
+Wealth quintile,dtp1,Q5 (richest),93.4,%
+Wealth quintile,dtp1,Q5-Q1 gap,50.2,pp
+Wealth quintile,dtp1,Q5/Q1 ratio,2.162037037037037,ratio
+Wealth quintile,dtp1,Slope index of inequality,64.9,pp
+Wealth quintile,dtp1,Concentration index,0.15921496473474395,index
+Wealth quintile,dtp3,Q1 (poorest),35.7,%
+Wealth quintile,dtp3,Q5 (richest),85.3,%
+Wealth quintile,dtp3,Q5-Q1 gap,49.599999999999994,pp
+Wealth quintile,dtp3,Q5/Q1 ratio,2.3893557422969187,ratio
+Wealth quintile,dtp3,Slope index of inequality,63.2,pp
+Wealth quintile,dtp3,Concentration index,0.18141370649443844,index
+Wealth quintile,mcv1,Q1 (poorest),35.4,%
+Wealth quintile,mcv1,Q5 (richest),84.1,%
+Wealth quintile,mcv1,Q5-Q1 gap,48.699999999999996,pp
+Wealth quintile,mcv1,Q5/Q1 ratio,2.3757062146892656,ratio
+Wealth quintile,mcv1,Slope index of inequality,62.5,pp
+Wealth quintile,mcv1,Concentration index,0.1866368047779022,index
+Wealth quintile,basic,Q1 (poorest),27.9,%
+Wealth quintile,basic,Q5 (richest),62.6,%
+Wealth quintile,basic,Q5-Q1 gap,34.7,pp
+Wealth quintile,basic,Q5/Q1 ratio,2.2437275985663083,ratio
+Wealth quintile,basic,Slope index of inequality,43.50000000000002,pp
+Wealth quintile,basic,Concentration index,0.17000488519785054,index
+Wealth quintile,none,Q1 (poorest),49.1,%
+Wealth quintile,none,Q5 (richest),4.9,%
+Wealth quintile,none,Q5-Q1 gap,-44.2,pp
+Wealth quintile,none,Q5/Q1 ratio,0.09979633401221996,ratio
+Wealth quintile,none,Slope index of inequality,-57.850000000000016,pp
+Wealth quintile,none,Concentration index,-0.3207207207207207,index
+Residence,dtp1,Urban,77.7,%
+Residence,dtp1,Rural,53.1,%
+Residence,dtp1,Urban-rural gap,24.6,pp
+Residence,dtp1,Urban/rural ratio,1.463276836158192,ratio
+Residence,dtp3,Urban,65.4,%
+Residence,dtp3,Rural,45.5,%
+Residence,dtp3,Urban-rural gap,19.900000000000006,pp
+Residence,dtp3,Urban/rural ratio,1.4373626373626376,ratio
+Residence,mcv1,Urban,63.9,%
+Residence,mcv1,Rural,43.1,%
+Residence,mcv1,Urban-rural gap,20.799999999999997,pp
+Residence,mcv1,Urban/rural ratio,1.482598607888631,ratio
+Residence,basic,Urban,47.7,%
+Residence,basic,Rural,33.8,%
+Residence,basic,Urban-rural gap,13.900000000000006,pp
+Residence,basic,Urban/rural ratio,1.411242603550296,ratio
+Residence,none,Urban,16.6,%
+Residence,none,Rural,40.5,%
+Residence,none,Urban-rural gap,-23.9,pp
+Residence,none,Urban/rural ratio,0.4098765432098766,ratio
+Maternal education,dtp1,No education,40.9,%
+Maternal education,dtp1,Higher education,94.7,%
+Maternal education,dtp1,Higher-no education gap,53.800000000000004,pp
+Maternal education,dtp3,No education,33.7,%
+Maternal education,dtp3,Higher education,88.6,%
+Maternal education,dtp3,Higher-no education gap,54.89999999999999,pp
+Maternal education,mcv1,No education,32.7,%
+Maternal education,mcv1,Higher education,89.2,%
+Maternal education,mcv1,Higher-no education gap,56.5,pp
+Maternal education,basic,No education,26.7,%
+Maternal education,basic,Higher education,68.3,%
+Maternal education,basic,Higher-no education gap,41.599999999999994,pp
+Maternal education,none,No education,51.0,%
+Maternal education,none,Higher education,4.5,%
+Maternal education,none,Higher-no education gap,-46.5,pp

@@ -1,0 +1,108 @@
+{
+ "TotalPages": 1,
+ "Data": [
+  {
+   "SurveyId": "NG1990DHS",
+   "SurveyYear": "1990",
+   "SurveyYearLabel": "1990",
+   "SurveyType": "DHS",
+   "FieldworkStart": "1990-04-01",
+   "FieldworkEnd": "1990-10-01",
+   "NumberOfWomen": 8781,
+   "NumberOfMen": ""
+  },
+  {
+   "SurveyId": "NG2003DHS",
+   "SurveyYear": "2003",
+   "SurveyYearLabel": "2003",
+   "SurveyType": "DHS",
+   "FieldworkStart": "2003-03-01",
+   "FieldworkEnd": "2003-08-01",
+   "NumberOfWomen": 7620,
+   "NumberOfMen": 2346
+  },
+  {
+   "SurveyId": "NG2008DHS",
+   "SurveyYear": "2008",
+   "SurveyYearLabel": "2008",
+   "SurveyType": "DHS",
+   "FieldworkStart": "2008-06-01",
+   "FieldworkEnd": "2008-10-01",
+   "NumberOfWomen": 33385,
+   "NumberOfMen": 15486
+  },
+  {
+   "SurveyId": "NG2010MIS",
+   "SurveyYear": "2010",
+   "SurveyYearLabel": "2010",
+   "SurveyType": "MIS",
+   "FieldworkStart": "2010-10-01",
+   "FieldworkEnd": "2010-12-01",
+   "NumberOfWomen": 6344,
+   "NumberOfMen": ""
+  },
+  {
+   "SurveyId": "NG2013DHS",
+   "SurveyYear": "2013",
+   "SurveyYearLabel": "2013",
+   "SurveyType": "DHS",
+   "FieldworkStart": "2013-02-01",
+   "FieldworkEnd": "2013-06-01",
+   "NumberOfWomen": 38948,
+   "NumberOfMen": 17359
+  },
+  {
+   "SurveyId": "NG2015MIS",
+   "SurveyYear": "2015",
+   "SurveyYearLabel": "2015",
+   "SurveyType": "MIS",
+   "FieldworkStart": "2015-10-01",
+   "FieldworkEnd": "2015-11-01",
+   "NumberOfWomen": 8034,
+   "NumberOfMen": ""
+  },
+  {
+   "SurveyId": "NG2018DHS",
+   "SurveyYear": "2018",
+   "SurveyYearLabel": "2018",
+   "SurveyType": "DHS",
+   "FieldworkStart": "2018-08-01",
+   "FieldworkEnd": "2018-12-01",
+   "NumberOfWomen": 41821,
+   "NumberOfMen": 13311
+  },
+  {
+   "SurveyId": "NG2021MIS",
+   "SurveyYear": "2021",
+   "SurveyYearLabel": "2021",
+   "SurveyType": "MIS",
+   "FieldworkStart": "2021-10-01",
+   "FieldworkEnd": "2021-12-01",
+   "NumberOfWomen": 14476,
+   "NumberOfMen": ""
+  },
+  {
+   "SurveyId": "NG2024DHS",
+   "SurveyYear": "2024",
+   "SurveyYearLabel": "2024",
+   "SurveyType": "DHS",
+   "FieldworkStart": "2023-12-01",
+   "FieldworkEnd": "2024-05-01",
+   "NumberOfWomen": 39050,
+   "NumberOfMen": 12204
+  },
+  {
+   "SurveyId": "NG2025DHS",
+   "SurveyYear": "2025",
+   "SurveyYearLabel": "2025",
+   "SurveyType": "DHS",
+   "FieldworkStart": "2025-12-01",
+   "FieldworkEnd": "2026-02-01",
+   "NumberOfWomen": 27188,
+   "NumberOfMen": 12433
+  }
+ ],
+ "RecordsReturned": 10,
+ "Page": "1",
+ "RecordCount": 10
+}
