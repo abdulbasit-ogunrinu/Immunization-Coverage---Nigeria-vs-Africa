@@ -9,6 +9,6 @@ assets/fonts/*.ttf binary
 # Generated outputs must not drive the repository language bar. The HTML report
 # embeds every chart as base64, so without this override GitHub reports HTML as
 # the primary language even though the project is implemented in Python.
-reports/*.html linguist-generated=true
+reports/*.html linguist-generated=true linguist-documentation=true linguist-vendored=true
 reports/*.md linguist-documentation=true
-outputs/** linguist-generated=true
+outputs/** linguist-generated=true linguist-vendored=true
