@@ -5,9 +5,9 @@
 Public Health Data Analytics · 29 November 2026  
 WUENIC 2000–2025 · NDHS 2023–24 · 47 African countries · 37 Nigerian states · 11 charts
 
-This README is the project's full report. It states the main question, aim and objectives, the data and methods, the findings with all figures and tables, the implications and priorities, and the reproducibility steps. A self-contained HTML version is also available at `reports/immunization_report.html`.
+This README is the project's full report. It states the main question, aim and objectives, the data and methods, the findings with all figures and tables, the implications and priorities, and the reproducibility steps. A self-contained HTML version is also published on GitHub Pages from the `gh-pages` branch.
 
-> **Open the dashboard:** [Immunization Coverage — Nigeria vs Africa on GitHub Pages](https://abdulbasit-ogunrinu.github.io/Immunization-Coverage---Nigeria-vs-Africa/reports/immunization_report.html). The HTML file keeps its original name and is served directly from the repository.
+> **Open the dashboard:** [Immunization Coverage — Nigeria vs Africa on GitHub Pages](https://abdulbasit-ogunrinu.github.io/Immunization-Coverage---Nigeria-vs-Africa/reports/immunization_report.html). The HTML file keeps its original name and is served from the repository's `gh-pages` branch.
 
 ## About this project
 
@@ -426,8 +426,9 @@ outputs/
 
 reports/
   immunization_report.md
-  immunization_report.html
 ```
+
+`python -m src.report` also writes `reports/immunization_report.html` locally; that self-contained file is published from the `gh-pages` branch rather than committed to the Python source branch.
 
 ### Run it
 
@@ -450,7 +451,7 @@ python -m src.report
 
 Raw downloads are cached; `src.acquire` records URL, timestamp, row count and SHA-256 hash for each file in `data/raw/manifest.json`. Hashes are computed from the exact bytes on disk, and every non-forced run verifies the cache before analysis. Re-running the pipeline reproduces the report from those cached inputs; use `--force` to replace stale or failed files.
 
-**Outputs to open:** [the GitHub Pages dashboard](https://abdulbasit-ogunrinu.github.io/Immunization-Coverage---Nigeria-vs-Africa/reports/immunization_report.html), `reports/immunization_report.html` (self-contained; figures embedded, no external assets), or `reports/immunization_report.md`.
+**Outputs to open:** [the GitHub Pages dashboard](https://abdulbasit-ogunrinu.github.io/Immunization-Coverage---Nigeria-vs-Africa/reports/immunization_report.html) (self-contained; figures embedded, no external assets) or `reports/immunization_report.md`. The HTML is regenerated locally with `python -m src.report` and published on the `gh-pages` branch.
 
 **Key inputs:** WHO Global Health Observatory WUENIC indicators `WHS4_100` (DTP3), `WHS8_110` (MCV1) and `VACCINECOVERAGE_DTP1`; DHS indicators `CH_VACC_C_DP1`, `CH_VACC_C_DP3`, `CH_VACC_C_MSL`, `CH_VACC_C_BAS` and `CH_VACC_C_NON`; NDHS 2023–24 (`NG2024DHS`); geoBoundaries NGA ADM1. The full source list and hashes are in `data/raw/manifest.json`.
 
